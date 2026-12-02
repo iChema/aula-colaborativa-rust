@@ -101,6 +101,10 @@ NEXT_PUBLIC_REVERB_APP_KEY=aula-rust-public-key
 
 Para volver a PHP, cambia la URL de API a http://localhost:18080 y Reverb a ws://localhost:18081. Usa la clave REVERB_APP_KEY que generó Laravel PHP en el .env de aquel repo. En Expo se usan los mismos valores con el prefijo EXPO_PUBLIC_ en lugar de NEXT_PUBLIC_. En un teléfono físico, reemplaza localhost por la IP local de la computadora y ajusta los listeners para aceptar conexiones de la red.
 
+## Comparar PHP y Rust
+
+Consulta la [guía comparativa](COMPARATIVA_PHP_RUST.md) para ver equivalencias de sintaxis y el mismo endpoint implementado en los dos backends.
+
 ## Qué incluye
 
 - Inicio de sesión web con cookie y protección CSRF, además de tokens Bearer de 24 horas compatibles con Sanctum.
